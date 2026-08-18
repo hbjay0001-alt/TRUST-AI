@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | TRUST AI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="logo">TRUST AI</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="registration.html">Register</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="intro">
+      <h1>Contact TRUST AI</h1>
+      <p>Need help or want to share feedback? Use this page to reach out about the fraud detection demo.</p>
+    </section>
+
+    <section class="contact-grid">
+      <div class="box info-box">
+        <h2>Get in touch</h2>
+        <p>Reach out for guidance on the demo verification process, fraud awareness, or how TRUST AI works.</p>
+        <div class="info-row">
+          <span>Email</span>
+          <strong>support@trustai.demo</strong>
+        </div>
+        <div class="info-row">
+          <span>Phone</span>
+          <strong>+91 8000 123 456</strong>
+        </div>
+        <div class="info-row">
+          <span>Hours</span>
+          <strong>Mon–Fri, 9AM–6PM IST</strong>
+        </div>
+      </div>
+      <div class="box">
+        <h2>Support Center</h2>
+        <p>Send your message below and our demo support team will guide you through the TRUST AI experience.</p>
+        <form class="form" onsubmit="event.preventDefault(); showToast('Message sent in demo mode.', 'info');">
+          <label>Name<input type="text" placeholder="Your name" required /></label>
+          <label>Email<input type="email" placeholder="you@example.com" required /></label>
+          <label>Message<textarea rows="5" placeholder="Tell us what you need"></textarea></label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
